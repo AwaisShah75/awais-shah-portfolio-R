@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Awais Shah - Embedded &amp; AI Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#360f00",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-container-lowest": "#0e0e0f",
+                        "on-background": "#e5e2e3",
+                        "surface": "#131314",
+                        "outline": "#8d90a0",
+                        "accent-glow": "rgba(37, 99, 235, 0.15)",
+                        "secondary-container": "#6001d1",
+                        "on-tertiary-container": "#ffede6",
+                        "tertiary": "#ffb596",
+                        "on-surface": "#e5e2e3",
+                        "on-primary-fixed": "#00174b",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-container": "#bc4800",
+                        "on-tertiary": "#581e00",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "on-primary-container": "#eeefff",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#b4c5ff",
+                        "text-muted": "#94A3B8",
+                        "inverse-on-surface": "#313031",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "surface-container-low": "#1c1b1c",
+                        "outline-variant": "#434655",
+                        "surface-container-high": "#2a2a2b",
+                        "on-error": "#690005",
+                        "secondary": "#d2bbff",
+                        "on-primary": "#002a78",
+                        "on-secondary-container": "#c9aeff",
+                        "surface-variant": "#353436",
+                        "tertiary-fixed": "#ffdbcd",
+                        "border-subtle": "#262626",
+                        "inverse-primary": "#0053db",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "secondary-fixed": "#eaddff",
+                        "on-secondary": "#3f008e",
+                        "inverse-surface": "#e5e2e3",
+                        "on-secondary-fixed": "#25005a",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "background": "#131314",
+                        "surface-container-highest": "#353436",
+                        "surface-container": "#201f20",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "surface-bright": "#3a393a",
+                        "error": "#ffb4ab",
+                        "surface-card": "#121214",
+                        "primary-container": "#2563eb",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "surface-dim": "#131314",
+                        "primary": "#b4c5ff",
+                        "error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "grid-columns": "12",
+                        "section-padding": "120px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Geist"],
+                        "technical-sm": ["JetBrains Mono"],
+                        "display": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "technical-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "500" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #131314;
+            color: #e5e2e3;
+        }
+        .glass-card {
+            background: rgba(18, 18, 20, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid #262626;
+        }
+        .glow-bg {
+            background: radial-gradient(circle at center, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md bg-background text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-border-subtle">
+<div class="flex justify-between items-center h-20 px-8 max-w-[1200px] mx-auto">
+<div class="font-headline-lg text-headline-lg font-bold tracking-tighter text-on-surface">AWAIS SHAH</div>
+<div class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 transition-transform active:opacity-80" href="#systems">Systems</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 transition-transform active:opacity-80" href="#research">Research</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 transition-transform active:opacity-80" href="#experience">Experience</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 scale-95 transition-transform active:opacity-80" href="#contact">Contact</a>
+</div>
+<button class="font-technical-sm text-technical-sm px-6 py-2 border border-border-subtle rounded text-on-surface hover:text-primary hover:border-primary transition-colors">CV / PDF</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 px-8 max-w-[1200px] mx-auto">
+<div class="absolute inset-0 glow-bg z-0 pointer-events-none"></div>
+<div class="relative z-10 text-center space-y-8 max-w-4xl mx-auto">
+<h1 class="font-display text-display text-on-surface tracking-tighter">AWAIS SHAH</h1>
+<p class="font-headline-lg text-headline-lg text-on-surface-variant max-w-2xl mx-auto">
+                Edge AI | Computer Vision | Embedded Systems
+            </p>
+<div class="flex justify-center gap-4 pt-8">
+<a class="bg-primary-container text-white px-8 py-3 rounded font-technical-sm text-technical-sm hover:opacity-90 transition-opacity" href="#research">View Research</a>
+<a class="border border-border-subtle text-on-surface px-8 py-3 rounded font-technical-sm text-technical-sm hover:border-primary hover:text-primary transition-colors" href="#">Download CV</a>
+</div>
+</div>
+</section>
+<!-- Decoding My Journey -->
+<section class="py-section-padding px-8 max-w-[1200px] mx-auto border-t border-border-subtle relative" id="systems">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[3/4] w-full rounded-lg overflow-hidden border border-border-subtle relative group">
+<img alt="Profile" class="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500" src="https://placeholder.pics/svg/300"/>
+</div>
+</div>
+<div class="md:col-span-7 space-y-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Decoding My Journey</h2>
+<p class="text-on-surface-variant max-w-xl">
+                        I am an Embedded &amp; AI Engineer specializing in deploying complex neural networks onto resource-constrained hardware. My work sits at the intersection of algorithm optimization and system-level architecture, ensuring high-performance inference at the edge.
+                    </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="glass-card p-4 rounded-lg text-center hover:border-primary transition-colors">
+<div class="font-display text-display text-primary">03</div>
+<div class="font-technical-sm text-technical-sm text-on-surface-variant uppercase mt-2">Publications</div>
+</div>
+<div class="glass-card p-4 rounded-lg text-center hover:border-primary transition-colors">
+<div class="font-display text-display text-primary">12+</div>
+<div class="font-technical-sm text-technical-sm text-on-surface-variant uppercase mt-2">Projects</div>
+</div>
+<div class="glass-card p-4 rounded-lg text-center hover:border-primary transition-colors">
+<div class="font-display text-display text-primary">50k</div>
+<div class="font-technical-sm text-technical-sm text-on-surface-variant uppercase mt-2">Training Imgs</div>
+</div>
+<div class="glass-card p-4 rounded-lg text-center hover:border-primary transition-colors">
+<div class="font-display text-display text-primary">1M+</div>
+<div class="font-technical-sm text-technical-sm text-on-surface-variant uppercase mt-2">Training Iters</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 border-t border-border-subtle bg-surface dark:bg-surface">
+<div class="max-w-[1200px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-technical-sm text-technical-sm font-label-caps text-label-caps text-on-surface-variant opacity-80">
+                © 2024 Awais Shah. Engineered for Performance.
+            </div>
+<div class="flex gap-6">
+<a class="font-technical-sm text-technical-sm font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="font-technical-sm text-technical-sm font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-technical-sm text-technical-sm font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">ResearchGate</a>
+<a class="font-technical-sm text-technical-sm font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Email</a>
+</div>
+</div>
+</footer>
+</body></html>

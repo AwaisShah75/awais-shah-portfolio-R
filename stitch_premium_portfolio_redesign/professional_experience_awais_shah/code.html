@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Geist Font simulation via Inter/System-sans as standard Geist requires specific hosting, but using the font-family tokens as requested -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#b4c5ff",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "inverse-surface": "#e5e2e3",
+                    "text-muted": "#94A3B8",
+                    "accent-glow": "rgba(37, 99, 235, 0.15)",
+                    "tertiary-fixed": "#ffdbcd",
+                    "on-tertiary-fixed": "#360f00",
+                    "on-tertiary-container": "#ffede6",
+                    "outline": "#8d90a0",
+                    "inverse-primary": "#0053db",
+                    "surface-container-highest": "#353436",
+                    "on-surface": "#e5e2e3",
+                    "tertiary": "#ffb596",
+                    "on-secondary-fixed": "#25005a",
+                    "border-subtle": "#262626",
+                    "on-secondary": "#3f008e",
+                    "tertiary-container": "#bc4800",
+                    "secondary": "#d2bbff",
+                    "surface-card": "#121214",
+                    "surface-container-low": "#1c1b1c",
+                    "secondary-container": "#6001d1",
+                    "surface-container-high": "#2a2a2b",
+                    "outline-variant": "#434655",
+                    "background": "#131314",
+                    "surface-dim": "#131314",
+                    "on-tertiary": "#581e00",
+                    "inverse-on-surface": "#313031",
+                    "surface-variant": "#353436",
+                    "on-secondary-container": "#c9aeff",
+                    "error": "#ffb4ab",
+                    "surface-container-lowest": "#0e0e0f",
+                    "on-error": "#690005",
+                    "surface": "#131314",
+                    "primary": "#b4c5ff",
+                    "secondary-fixed": "#eaddff",
+                    "on-tertiary-fixed-variant": "#7d2d00",
+                    "secondary-fixed-dim": "#d2bbff",
+                    "on-background": "#e5e2e3",
+                    "on-error-container": "#ffdad6",
+                    "on-surface-variant": "#c3c6d7",
+                    "on-primary-container": "#eeefff",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "surface-bright": "#3a393a",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "primary-fixed": "#dbe1ff",
+                    "surface-container": "#201f20",
+                    "on-primary-fixed": "#00174b",
+                    "primary-container": "#2563eb",
+                    "on-secondary-fixed-variant": "#5a00c6",
+                    "on-primary": "#002a78",
+                    "error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "gutter": "32px",
+                    "grid-columns": "12",
+                    "section-padding": "120px"
+            },
+            "fontFamily": {
+                    "label-caps": ["JetBrains Mono"],
+                    "technical-sm": ["JetBrains Mono"],
+                    "headline-lg-mobile": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "technical-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #131314;
+            color: #e5e2e3;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-border-subtle sticky top-0 w-full z-50">
+<nav class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-16">
+<div class="font-display text-body-md font-bold tracking-tighter text-on-surface">SYST_ARCH v1.0</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-technical-sm text-technical-sm tracking-tight text-text-muted hover:text-on-surface transition-colors" href="#">Home</a>
+<a class="font-technical-sm text-technical-sm tracking-tight text-text-muted hover:text-on-surface transition-colors" href="#">Systems</a>
+<a class="font-technical-sm text-technical-sm tracking-tight text-text-muted hover:text-on-surface transition-colors" href="#">Research</a>
+<a class="font-technical-sm text-technical-sm tracking-tight text-primary dark:text-primary-fixed-dim border-b-2 border-primary pb-1" href="#">Experience</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="font-technical-sm text-technical-sm tracking-tight text-primary p-2 hover:bg-surface-container-high/50 transition-all duration-300 rounded">
+<span class="material-symbols-outlined">terminal</span>
+</button>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 font-technical-sm text-technical-sm rounded-lg hover:opacity-80 active:scale-[0.99] transition-all">
+                    Connect
+                </button>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-gutter">
+<!-- Hero Section -->
+<section class="py-section-padding">
+<div class="grid grid-cols-12 gap-gutter items-end">
+<div class="col-span-12 md:col-span-8">
+<h1 class="font-display text-display mb-6">Professional <br/><span class="text-primary-fixed-dim">Trajectory.</span></h1>
+<p class="font-body-md text-body-md text-text-muted max-w-2xl">
+                        A chronological record of engineering contributions, system architecture design, and high-performance computation implementation across the embedded systems landscape.
+                    </p>
+</div>
+<div class="col-span-12 md:col-span-4 flex md:justify-end">
+<div class="p-6 border border-border-subtle bg-surface-card rounded-xl">
+<div class="font-label-caps text-label-caps text-primary-fixed-dim mb-2 uppercase">Status</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-technical-sm text-technical-sm">ACTIVE // SENIOR STAFF ENGINEER</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Timeline -->
+<section class="pb-section-padding">
+<div class="grid grid-cols-12 gap-gutter relative">
+<!-- Timeline Vertical Line -->
+<div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-[1px] bg-border-subtle transform md:-translate-x-1/2 hidden md:block"></div>
+<!-- Entry 1: Current -->
+<div class="col-span-12 md:col-span-5 md:text-right relative mb-16">
+<div class="font-label-caps text-label-caps text-primary-fixed-dim mb-2">2021 — PRESENT</div>
+<h3 class="font-headline-lg text-headline-lg mb-1">Lead Systems Architect</h3>
+<div class="font-technical-sm text-technical-sm text-on-surface mb-4">NeuralCore Dynamics</div>
+<div class="bg-surface-card border border-border-subtle p-6 hover:border-primary transition-all duration-300">
+<ul class="space-y-4 text-left font-body-md text-body-md text-text-muted">
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Orchestrated the transition from monolithic firmware to a distributed micro-kernel architecture, reducing system latency by 42%.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Architected an ARM-based RTOS abstraction layer supporting heterogeneous multi-core processing for edge AI inference.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Mentored a cross-functional team of 12 engineers, implementing CI/CD pipelines for hardware-in-the-loop (HIL) testing.</span>
+</li>
+</ul>
+</div>
+<!-- Timeline Node -->
+<div class="absolute -left-[37px] md:left-auto md:-right-[41px] top-1 w-4 h-4 bg-primary rounded-full border-4 border-background z-10 hidden md:block"></div>
+</div>
+<div class="md:col-span-2"></div> <!-- Spacer -->
+<!-- Entry 2: Previous -->
+<div class="col-span-12 md:col-start-8 md:col-span-5 relative mb-16">
+<div class="font-label-caps text-label-caps text-primary-fixed-dim mb-2">2018 — 2021</div>
+<h3 class="font-headline-lg text-headline-lg mb-1">Senior Embedded Engineer</h3>
+<div class="font-technical-sm text-technical-sm text-on-surface mb-4">Quantum Avionics</div>
+<div class="bg-surface-card border border-border-subtle p-6 hover:border-primary transition-all duration-300">
+<ul class="space-y-4 font-body-md text-body-md text-text-muted">
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Developed safety-critical flight control software compliant with DO-178C Level A standards using C++ and Ada.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Optimized memory footprint for low-power FPGA-integrated processors, achieving a 30% reduction in power consumption.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Designed custom PCIe driver interface for high-throughput telemetry data processing in real-time environments.</span>
+</li>
+</ul>
+</div>
+<!-- Timeline Node -->
+<div class="absolute -left-[37px] md:-left-[41px] top-1 w-4 h-4 bg-border-subtle rounded-full border-4 border-background z-10 hidden md:block"></div>
+</div>
+<!-- Entry 3: Earlier -->
+<div class="col-span-12 md:col-span-5 md:text-right relative mb-16">
+<div class="font-label-caps text-label-caps text-primary-fixed-dim mb-2">2015 — 2018</div>
+<h3 class="font-headline-lg text-headline-lg mb-1">Systems Developer</h3>
+<div class="font-technical-sm text-technical-sm text-on-surface mb-4">Industrial Robotics Corp.</div>
+<div class="bg-surface-card border border-border-subtle p-6 hover:border-primary transition-all duration-300">
+<ul class="space-y-4 text-left font-body-md text-body-md text-text-muted">
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Integrated EtherCAT communication protocols for synchronized multi-axis motion control systems.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary-fixed-dim">•</span>
+<span>Implemented sensor fusion algorithms for LIDAR and IMU data to enhance autonomous navigation reliability.</span>
+</li>
+</ul>
+</div>
+<!-- Timeline Node -->
+<div class="absolute -left-[37px] md:left-auto md:-right-[41px] top-1 w-4 h-4 bg-border-subtle rounded-full border-4 border-background z-10 hidden md:block"></div>
+</div>
+</div>
+</section>
+<!-- Skills Matrix Section -->
+<section class="pb-section-padding">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-12 gap-4">
+<h2 class="font-display text-headline-lg">Technical <span class="text-primary-fixed-dim">Matrix.</span></h2>
+<div class="font-technical-sm text-technical-sm text-text-muted">V4.02 STACK OPTIMIZATION</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Languages -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-border-subtle relative overflow-hidden group">
+<div class="absolute inset-0 bg-accent-glow opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary">code</span>
+<h4 class="font-label-caps text-label-caps uppercase">Languages</h4>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">C++20</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Rust</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Assembly (ARM)</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Python</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Verilog</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Golang</span>
+</div>
+</div>
+<!-- Tools & Platforms -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-border-subtle relative overflow-hidden group">
+<div class="absolute inset-0 bg-accent-glow opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary">build</span>
+<h4 class="font-label-caps text-label-caps uppercase">Tools &amp; OS</h4>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">FreeRTOS</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Linux Kernel</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Docker</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">QEMU</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">GDB/LLDB</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Zephyr RTOS</span>
+</div>
+</div>
+<!-- Frameworks & Protocols -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-border-subtle relative overflow-hidden group">
+<div class="absolute inset-0 bg-accent-glow opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary">hub</span>
+<h4 class="font-label-caps text-label-caps uppercase">Systems</h4>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">CAN Bus</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">SPI/I2C</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">CUDA</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">TensorRT</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">Ethernet/IP</span>
+<span class="bg-surface-container-highest px-3 py-1 border border-border-subtle font-technical-sm text-technical-sm rounded">ROS2</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Deep Dive Cards -->
+<section class="pb-section-padding">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 bg-surface-card border border-border-subtle p-8 flex flex-col justify-between group cursor-pointer hover:border-primary-fixed-dim transition-all">
+<div>
+<div class="font-label-caps text-label-caps text-text-muted mb-4 uppercase">Publication</div>
+<h5 class="font-headline-lg text-headline-lg mb-4">Zero-Copy Memory Management in RTOS</h5>
+<p class="font-body-md text-body-md text-text-muted">A deep dive into reducing context-switch overhead in mission-critical applications.</p>
+</div>
+<div class="mt-8 flex items-center gap-2 text-primary group-hover:gap-4 transition-all">
+<span class="font-technical-sm text-technical-sm">Read Whitepaper</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<div class="col-span-12 md:col-span-8 overflow-hidden rounded-lg border border-border-subtle relative h-[400px]">
+<img alt="Embedded Architecture" class="w-full h-full object-cover opacity-60" data-alt="A close-up, high-detail macro photograph of a modern microprocessor circuit board with glowing blue traces and fiber optic highlights. The lighting is moody and dark, emphasizing the precision engineering and technical depth of the hardware. The aesthetic is professional and high-tech, focusing on deep blacks and vibrant primary blue accents to create an atmosphere of advanced computing power." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbvQ9MGusp6yoCZ79N3oTmpS3niVUdgGaHtUgq2sKg139mujxe0HKOOeoK67g-ip5an_1YcxaVj-yme0H-vtT-Xbj35dKmkRWz0TtRpnAPY3O2be4VhX-js4J8CpHl51bechkbyF0jUYR29hwKfpAgR4ZFEbI6cc21dwx1xpi0NhjM-Tfg766mta_qqYbezjVnbySaADcJnT_D-SkHC7uquprlGgVqbtaaK0m0w-sWvFMEXYs9ENqWEJyGkwzMGJ41IHrX3LEW9rE1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<div class="font-label-caps text-label-caps text-primary-fixed-dim mb-2 uppercase">Hardware Lab</div>
+<h4 class="font-headline-lg text-headline-lg">System-on-Chip (SoC) Optimization Environment</h4>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-border-subtle bg-background py-section-padding">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="font-label-caps text-label-caps text-on-surface-variant">SYSTEM ARCHITECT</div>
+<p class="font-technical-sm text-technical-sm text-text-muted">© 2024 SYSTEM ARCHITECT. BUILT FOR HIGH-PERFORMANCE.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Documentation</a>
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Repository</a>
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Status</a>
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

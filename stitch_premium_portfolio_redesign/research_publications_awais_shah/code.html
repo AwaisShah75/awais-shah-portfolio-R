@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Research | SYST_ARCH v1.0</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @font-face {
+            font-family: 'Geist';
+            src: url('https://fonts.cdnfonts.com/s/91212/Geist-Regular.woff') format('woff');
+        }
+        @font-face {
+            font-family: 'Geist';
+            src: url('https://fonts.cdnfonts.com/s/91212/Geist-Bold.woff') format('woff');
+            font-weight: 700;
+        }
+        body {
+            background-color: #131314;
+            color: #e5e2e3;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-panel {
+            background: rgba(18, 18, 20, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .glow-hint {
+            background: radial-gradient(circle at center, rgba(37, 99, 235, 0.05) 0%, transparent 70%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#b4c5ff",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "inverse-surface": "#e5e2e3",
+                      "text-muted": "#94A3B8",
+                      "accent-glow": "rgba(37, 99, 235, 0.15)",
+                      "tertiary-fixed": "#ffdbcd",
+                      "on-tertiary-fixed": "#360f00",
+                      "on-tertiary-container": "#ffede6",
+                      "outline": "#8d90a0",
+                      "inverse-primary": "#0053db",
+                      "surface-container-highest": "#353436",
+                      "on-surface": "#e5e2e3",
+                      "tertiary": "#ffb596",
+                      "on-secondary-fixed": "#25005a",
+                      "border-subtle": "#262626",
+                      "on-secondary": "#3f008e",
+                      "tertiary-container": "#bc4800",
+                      "secondary": "#d2bbff",
+                      "surface-card": "#121214",
+                      "surface-container-low": "#1c1b1c",
+                      "secondary-container": "#6001d1",
+                      "surface-container-high": "#2a2a2b",
+                      "outline-variant": "#434655",
+                      "background": "#131314",
+                      "surface-dim": "#131314",
+                      "on-tertiary": "#581e00",
+                      "inverse-on-surface": "#313031",
+                      "surface-variant": "#353436",
+                      "on-secondary-container": "#c9aeff",
+                      "error": "#ffb4ab",
+                      "surface-container-lowest": "#0e0e0f",
+                      "on-error": "#690005",
+                      "surface": "#131314",
+                      "primary": "#b4c5ff",
+                      "secondary-fixed": "#eaddff",
+                      "on-tertiary-fixed-variant": "#7d2d00",
+                      "secondary-fixed-dim": "#d2bbff",
+                      "on-background": "#e5e2e3",
+                      "on-error-container": "#ffdad6",
+                      "on-surface-variant": "#c3c6d7",
+                      "on-primary-container": "#eeefff",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "surface-bright": "#3a393a",
+                      "tertiary-fixed-dim": "#ffb596",
+                      "primary-fixed": "#dbe1ff",
+                      "surface-container": "#201f20",
+                      "on-primary-fixed": "#00174b",
+                      "primary-container": "#2563eb",
+                      "on-secondary-fixed-variant": "#5a00c6",
+                      "on-primary": "#002a78",
+                      "error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "gutter": "32px",
+                      "grid-columns": "12",
+                      "section-padding": "120px"
+              },
+              "fontFamily": {
+                      "label-caps": ["JetBrains Mono"],
+                      "technical-sm": ["JetBrains Mono"],
+                      "headline-lg-mobile": ["Geist"],
+                      "headline-lg": ["Geist"],
+                      "body-md": ["Inter"],
+                      "display": ["Geist"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "technical-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-xl border-b border-border-subtle">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-16">
+<div class="font-display text-body-md font-bold tracking-tighter text-on-surface">SYST_ARCH v1.0</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-technical-sm text-technical-sm tracking-tight text-text-muted hover:text-on-surface transition-colors" href="#">Home</a>
+<a class="font-technical-sm text-technical-sm tracking-tight text-text-muted hover:text-on-surface transition-colors" href="#">Systems</a>
+<a class="font-technical-sm text-technical-sm tracking-tight text-primary dark:text-primary-fixed-dim border-b-2 border-primary pb-1" href="#">Research</a>
+<a class="font-technical-sm text-technical-sm tracking-tight text-text-muted hover:text-on-surface transition-colors" href="#">Experience</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<button class="bg-primary-container text-on-primary-container px-4 py-1.5 font-technical-sm text-technical-sm rounded hover:opacity-80 active:scale-[0.99] transition-all">Connect</button>
+</div>
+</div>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="py-section-padding relative overflow-hidden">
+<div class="absolute inset-0 glow-hint -z-10"></div>
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-12 gap-gutter items-end">
+<div class="col-span-12 lg:col-span-8">
+<div class="mb-6 font-label-caps text-label-caps text-primary tracking-widest uppercase">Research Portfolio</div>
+<h1 class="font-display text-display mb-8">Neural Systems &amp; <br/>Edge Intelligence.</h1>
+<p class="text-text-muted max-w-2xl text-lg">Investigating the intersection of real-time embedded architectures and lightweight neural network optimization for autonomous edge devices.</p>
+</div>
+<div class="col-span-12 lg:col-span-4 lg:text-right">
+<div class="inline-block p-4 border border-border-subtle bg-surface-container-low">
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-2">LAST UPDATE</div>
+<div class="font-technical-sm text-technical-sm">SYS_ID: 0x4F2A_RESEARCH_LOG</div>
+<div class="text-primary font-technical-sm">2024.10.24.0800_UTC</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visualization Section -->
+<section class="py-16 border-y border-border-subtle bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 space-y-8">
+<div>
+<h3 class="font-headline-lg text-headline-lg mb-4">Inference Dynamics</h3>
+<p class="text-text-muted">Visualizing the trade-offs between model quantization levels (INT8 vs FP16) and frame-per-second throughput on ARM Cortex-M7 platforms.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 border border-border-subtle">
+<div class="text-primary font-display text-2xl font-bold">98.2%</div>
+<div class="font-label-caps text-[10px] text-text-muted uppercase">Accuracy (FP16)</div>
+</div>
+<div class="p-4 border border-border-subtle">
+<div class="text-primary font-display text-2xl font-bold">14ms</div>
+<div class="font-label-caps text-[10px] text-text-muted uppercase">Latency (INT8)</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-8">
+<div class="aspect-video w-full border border-border-subtle relative group overflow-hidden bg-black">
+<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="A sophisticated 3D visualization of a complex neural network architecture with glowing nodes and interconnecting data streams. The aesthetic is dark and technical, featuring deep obsidian blacks and vibrant primary blue neon lines that represent signal transmission. The lighting is low-key, emphasizing the structural depth and mathematical precision of the model in an abstract digital void." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA01QJErx5wAh4Y0t9sltjyk25Sf5giL-xW_ml9MIekn48zBjHtV3hqaQwC4BRocq-4v2qXCQnWwk0H0CponZ-ipIKevKroDRy9wN3-ShBR0BLiR7-7WjxBkTTaWAAfaBwOub9vHKm8uExTDqeXf68Pw1x1p2q9RLwsCoQ9BvCA3heXZV4G0bHy_qKDmyYMe5MrfK8W6uh2_uIsXccN6BtMfrFynjLwN24S77ArSuuB0Nf49UlQ-GVONlGqrISH69lpIQZslIIketKn"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="px-6 py-2 border border-primary/50 glass-panel font-technical-sm text-primary uppercase tracking-widest">Live Architectural Visualization</div>
+</div>
+<div class="absolute bottom-4 right-4 flex gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-technical-sm text-[10px] text-primary">REAL-TIME DATA FEED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Publications Section -->
+<section class="py-section-padding">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg">Selected Publications</h2>
+<div class="h-1 w-20 bg-primary mt-4"></div>
+</div>
+<div class="hidden md:block font-technical-sm text-text-muted">ARCHIVE_TOTAL: 12_ENTRIES</div>
+</div>
+<div class="space-y-12">
+<!-- Publication 01 -->
+<article class="grid grid-cols-12 gap-gutter group border-l border-border-subtle pl-8 hover:border-primary transition-colors duration-500">
+<div class="col-span-12 md:col-span-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-2">2024 / CVPR</span>
+<h4 class="font-technical-sm text-technical-sm text-primary uppercase">Best Paper Nominee</h4>
+</div>
+<div class="col-span-12 md:col-span-9 space-y-6">
+<h3 class="font-headline-lg text-headline-lg group-hover:text-primary transition-colors cursor-pointer">Dynamic Pruning for Multi-Modal Transformers on Resource-Constrained Edge Devices</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-0.5 border border-border-subtle bg-surface-container-high font-technical-sm text-[12px]">Transformers</span>
+<span class="px-2 py-0.5 border border-border-subtle bg-surface-container-high font-technical-sm text-[12px]">Edge AI</span>
+<span class="px-2 py-0.5 border border-border-subtle bg-surface-container-high font-technical-sm text-[12px]">Pruning</span>
+</div>
+<div class="space-y-4">
+<div>
+<span class="font-label-caps text-[10px] text-text-muted uppercase">Abstract</span>
+<p class="text-text-muted mt-2 leading-relaxed">This research proposes a novel weight-importance ranking algorithm specifically designed for transformer architectures deployed on ARM-based microcontrollers. By leveraging temporal coherence in video streams, we achieve a 40% reduction in FLOPs with less than 0.5% degradation in Top-1 accuracy.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8 pt-4">
+<div>
+<span class="font-label-caps text-[10px] text-text-muted uppercase">Key Findings</span>
+<ul class="mt-2 space-y-2 font-technical-sm text-sm">
+<li class="flex items-start gap-2">
+<span class="text-primary">→</span>
+<span>Temporal weight re-use reduces DRAM access by 62%.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary">→</span>
+<span>Novel 'Bit-Shifting' kernel for 4-bit quantization.</span>
+</li>
+</ul>
+</div>
+<div class="flex items-end justify-start md:justify-end">
+<a class="flex items-center gap-2 px-6 py-3 border border-primary text-primary hover:bg-primary/5 transition-all group/btn" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="picture_as_pdf">picture_as_pdf</span>
+<span class="font-technical-sm text-technical-sm">DOWNLOAD_PDF</span>
+<span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+<div class="h-px w-full bg-border-subtle"></div>
+<!-- Publication 02 -->
+<article class="grid grid-cols-12 gap-gutter group border-l border-border-subtle pl-8 hover:border-primary transition-colors duration-500">
+<div class="col-span-12 md:col-span-3">
+<span class="font-label-caps text-label-caps text-on-surface-variant block mb-2">2023 / NeurIPS</span>
+<h4 class="font-technical-sm text-technical-sm text-text-muted uppercase">Workshop Paper</h4>
+</div>
+<div class="col-span-12 md:col-span-9 space-y-6">
+<h3 class="font-headline-lg text-headline-lg group-hover:text-primary transition-colors cursor-pointer">Synthesizing RTOS-Aware Neural Inference for Sub-Milliwatt Vision Applications</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-0.5 border border-border-subtle bg-surface-container-high font-technical-sm text-[12px]">RTOS</span>
+<span class="px-2 py-0.5 border border-border-subtle bg-surface-container-high font-technical-sm text-[12px]">Ultra-Low Power</span>
+<span class="px-2 py-0.5 border border-border-subtle bg-surface-container-high font-technical-sm text-[12px]">Embedded</span>
+</div>
+<div class="space-y-4">
+<div>
+<span class="font-label-caps text-[10px] text-text-muted uppercase">Abstract</span>
+<p class="text-text-muted mt-2 leading-relaxed">Integration of inference scheduling within FreeRTOS task management to minimize context switching overhead. We present a methodology for interrupt-driven neural processing that permits 'Always-On' vision within 500µW power budgets.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8 pt-4">
+<div>
+<span class="font-label-caps text-[10px] text-text-muted uppercase">Key Findings</span>
+<ul class="mt-2 space-y-2 font-technical-sm text-sm">
+<li class="flex items-start gap-2">
+<span class="text-primary">→</span>
+<span>Context-switching latency reduced by 120µs.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary">→</span>
+<span>Hardware-accelerated DMA for input tensor tiling.</span>
+</li>
+</ul>
+</div>
+<div class="flex items-end justify-start md:justify-end">
+<a class="flex items-center gap-2 px-6 py-3 border border-border-subtle text-on-surface hover:border-primary transition-all group/btn" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="picture_as_pdf">picture_as_pdf</span>
+<span class="font-technical-sm text-technical-sm">DOWNLOAD_PDF</span>
+<span class="material-symbols-outlined text-sm group-hover/btn:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Tech Stack Grid (Bento Style) -->
+<section class="py-section-padding bg-surface-container-low border-t border-border-subtle">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="md:col-span-2 p-8 bg-surface-card border border-border-subtle flex flex-col justify-between min-h-[300px]">
+<div>
+<span class="material-symbols-outlined text-primary mb-6" data-icon="memory" style="font-size: 40px;">memory</span>
+<h4 class="font-headline-lg text-headline-lg mb-2">Hardware Labs</h4>
+<p class="text-text-muted">Fully equipped laboratory for ARM/RISC-V profiling, thermal analysis, and EMI testing of edge AI modules.</p>
+</div>
+<div class="flex gap-4 font-technical-sm text-primary">
+<span>#ARM_Cortex_M</span>
+<span>#FPGA_Accel</span>
+</div>
+</div>
+<div class="p-8 bg-surface-card border border-border-subtle flex flex-col items-center justify-center text-center">
+<div class="font-display text-4xl text-primary font-bold mb-2">24k+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">GitHub Stars</div>
+<div class="mt-4 text-xs text-text-muted">Across Core Optim Libraries</div>
+</div>
+<div class="p-8 bg-surface-card border border-border-subtle flex flex-col items-center justify-center text-center">
+<div class="font-display text-4xl text-primary font-bold mb-2">0.9ms</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Inference Time</div>
+<div class="mt-4 text-xs text-text-muted">YOLO-v8 Tiny on STM32H7</div>
+</div>
+<div class="md:col-span-2 h-[200px] border border-border-subtle relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A close-up, high-detail macro shot of a complex silicon wafer and circuit paths illuminated by a cool blue ultraviolet light. The image captures the microscopic precision of the hardware architecture, with deep shadows and sharp metallic highlights. The atmosphere is laboratory-clean and high-tech, reinforcing an authoritative engineering aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC82lDCbxoEf5MaQQItqsOgZWjtgUXtX0-9c1tiu8QDp7rNwDD6kHBWqBHjpxbxb-fft4N_7FfniP29ZIpYOzbjqnK1x-DgwfKKpnJ1w_4E37ZjDnSFFQ5fFq4eHfwqLstmykQbKVTm9UD1CmORTJwQgASXnvc9qIN37QNUy6lj5zdX8AGhX0EwFjh-h-XHq5tbcRopNNMItYisv-0TeBaz2RX0J6KtjexKlJI9Oqu-kRs0KbZZYQxYNorixe0pwoX3HvlZ9L31hxNt"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+</div>
+<div class="md:col-span-2 p-8 bg-surface-card border border-border-subtle">
+<div class="font-label-caps text-label-caps text-primary mb-4 uppercase">Academic Affiliations</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center border-b border-border-subtle pb-2">
+<span class="font-technical-sm">Stanford AI Lab (SAIL)</span>
+<span class="text-text-muted text-xs">Research Fellow</span>
+</div>
+<div class="flex justify-between items-center border-b border-border-subtle pb-2">
+<span class="font-technical-sm">Embedded Systems Society</span>
+<span class="text-text-muted text-xs">Senior Member</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding text-center">
+<div class="max-w-3xl mx-auto px-gutter">
+<h2 class="font-display text-headline-lg mb-6">Interested in collaboration?</h2>
+<p class="text-text-muted mb-8">I am currently open to research partnerships focusing on open-source edge AI frameworks and hardware-software co-design projects.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="px-8 py-4 bg-primary text-on-primary font-technical-sm text-technical-sm hover:opacity-90 transition-opacity">Request Full Publication List</button>
+<button class="px-8 py-4 border border-border-subtle text-on-surface font-technical-sm text-technical-sm hover:bg-surface-container-high transition-colors">View Research Blog</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding border-t border-border-subtle bg-background">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase">SYSTEM ARCHITECT</div>
+<div class="flex gap-8">
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Documentation</a>
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Repository</a>
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Status</a>
+<a class="font-technical-sm text-technical-sm text-text-muted hover:text-primary transition-colors hover:underline decoration-primary/30" href="#">Contact</a>
+</div>
+<div class="font-technical-sm text-technical-sm text-primary-fixed-dim">© 2024 SYSTEM ARCHITECT. BUILT FOR HIGH-PERFORMANCE.</div>
+</div>
+</footer>
+</body></html>
